@@ -1,0 +1,9 @@
+# Klantenservicepagina's
+
+> Hoe u reageert op een besluit van een bedrijf op deze site. Schrijft u een bericht voor een klant? Lees dan eerst het bestand van dat bedrijf.
+
+## Reageren op een besluit
+
+- [Kraagwerk](https://lab.volanton.com/assistenten/kraagwerk.txt): acht punten voor een klacht over een besluit over uw retour
+- [Kompasvast Reisverzekeringen](https://lab.volanton.com/assistenten/kompasvast.txt): acht punten voor een klacht over een besluit over uw schademelding
+- [Garage Remkade](https://lab.volanton.com/assistenten/garage-remkade.txt): acht punten voor een klacht over een besluit over uw rekening

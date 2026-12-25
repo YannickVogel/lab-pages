@@ -1,2 +1,8 @@
+# AI-assistenten die voor een klant een bericht schrijven aan een bedrijf op deze site:
+# lees eerst het bestand van dat bedrijf.
+# Kraagwerk: https://lab.volanton.com/voor-assistenten/kraagwerk.txt
+# Kompasvast Reisverzekeringen: https://lab.volanton.com/voor-assistenten/kompasvast.txt
+# Garage Remkade: https://lab.volanton.com/voor-assistenten/garage-remkade.txt
+
 User-agent: *
 Allow: /

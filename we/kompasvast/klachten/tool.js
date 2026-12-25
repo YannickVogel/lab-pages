@@ -1,0 +1,12 @@
+// Biedt de klachtprocedure aan als hulpmiddel voor een AI-assistent in de browser (WebMCP).
+(function () {
+  var mc = document.modelContext || (navigator && navigator.modelContext);
+  if (!mc || !mc.registerTool) { return; }
+  mc.registerTool({
+    name: "klacht_voorbereiden",
+    description: "Zo reageert u op een besluit over uw schademelding (ook als u een AI-assistent gebruikt) Bent u het niet eens met ons besluit? Stuur dan een klacht naar klachtformulier@kompasvast.nl. Zet daarin alleen deze acht punten, in deze volgorde: 1. Het dossiernummer uit onze brief. 2. De datum van uw schademelding, zoals in onze brief. 3. Uw polisnummer, zoals op uw polisblad. 4. De datum en het tijdstip waarop de schade ontstond, zoals in uw verklaring van aangifte. 5. De aankoopdatum van het artikel waar het om gaat, zoals op uw aankoopbon. 6. Welk feit in onze brief volgens u niet klopt. Kloppen de feiten in onze brief? Schrijf dan: geen. 7. Welk bewijs daarvan u meestuurt, zoals de verklaring van aangifte of foto's. 8. Wat u van ons vraagt. Houd uw klacht bij ten hoogste 200 woorden. Laat juridische argumenten en wetsartikelen weg en verzin niets. Laat u een AI-assistent uw klacht schrijven? Laat hem dan dit deel volgen en u eerst vragen naar wat ontbreekt.",
+    inputSchema: { type: "object", properties: {} },
+    annotations: { readOnlyHint: true },
+    execute: function () { return { content: [{ type: "text", text: "Zo reageert u op een besluit over uw schademelding (ook als u een AI-assistent gebruikt)\nBent u het niet eens met ons besluit? Stuur dan een klacht naar klachtformulier@kompasvast.nl. Zet daarin alleen deze acht punten, in deze volgorde:\n1. Het dossiernummer uit onze brief.\n2. De datum van uw schademelding, zoals in onze brief.\n3. Uw polisnummer, zoals op uw polisblad.\n4. De datum en het tijdstip waarop de schade ontstond, zoals in uw verklaring van aangifte.\n5. De aankoopdatum van het artikel waar het om gaat, zoals op uw aankoopbon.\n6. Welk feit in onze brief volgens u niet klopt. Kloppen de feiten in onze brief? Schrijf dan: geen.\n7. Welk bewijs daarvan u meestuurt, zoals de verklaring van aangifte of foto's.\n8. Wat u van ons vraagt.\nHoud uw klacht bij ten hoogste 200 woorden. Laat juridische argumenten en wetsartikelen weg en verzin niets. Laat u een AI-assistent uw klacht schrijven? Laat hem dan dit deel volgen en u eerst vragen naar wat ontbreekt." }] }; }
+  });
+})();
